@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.5 - 2026-12-07
+
+### Security
+- Updated the transitive dependency `filelock` (via `huggingface-hub`) from 4.2.9 to 4.3.3 in `uv.lock`, which includes the upstream security fix (GHSA-jcf5-mpj4-xfg8, GHSA-gvhc-qmqx-22pq, GHSA-69rv-9gxw-r2jh). No behaviour change.
+
 ## 0.2.4 - 2026-11-17
 
 ### Fixed
